@@ -1,0 +1,1 @@
+_Kangaroos have large, powerful hind legs, large feet adapted for leaping_
